@@ -1,0 +1,361 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+.mn{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(https://www.nokia.com/sites/default/files/2026-07/cityscape-1920x1080-2.jpg) no-repeat center/cover;
+}
+.nav{
+    width: 100%;
+    height: 70px;
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    background: none;
+}
+.nav img{
+    width: 100px;
+}
+.nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+}
+.nav:hover{
+   background-color: white;
+   color: dodgerblue;
+}
+li{
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 5px;
+}
+li::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: dodgerblue;
+    transition: width 0.5s ease;
+}
+li:hover::before{
+    width: 100%;
+}        
+.nav:hover {
+    background-color: white;
+}
+.bdf{
+    width: 700px;
+    height: 300px;
+    color: white;
+    font-size: 30px;
+    margin: 80px 50px;
+}
+.bdf h1{
+    font-weight: 300;
+}
+
+.po{
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+.but{
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: white;
+    color: dodgerblue;
+    font-weight: bold;
+    border: none;
+}
+.bur{
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: rgb(66, 66, 66);
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+.ho{
+    width: 900px;
+    height: 50px;
+    font-size: 20px;
+    margin: 50px 50px;
+}
+.ba1{
+    width: 90%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px auto;
+}
+.ba1 img{
+    width: 50%;
+    height: 50vh;
+    object-fit: cover;
+}
+.ba1 button{
+    width: 400px;
+    height: 50px;
+    background-color: rgb(0, 26, 255);
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.ba1 button:hover{
+    background-color: rgb(1, 20, 189);
+}
+.ta h1{
+    padding: 50px 0px 0px 40px;
+    font-weight: 300;
+}
+.cont{
+   width: 100%;
+   height: 100vh;
+   background-color: rgb(206, 222, 234); 
+}
+.carusel img {
+    width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.carusel {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    overflow-x: auto;
+    margin-left: 40px;
+}
+
+.carusel::-webkit-scrollbar {
+    display: none;
+}
+.car{
+    width: 350px;
+    height: 350px;
+}
+.car{
+    font-weight: 300;
+}
+.car h2{
+    font-weight: 200;
+}
+.pp{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: dodgerblue;
+    font-size: 50px;
+    border: 2px solid dodgerblue;
+    background-color: rgb(227, 241, 246);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lo{
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    margin-top:  30px;
+    gap: 20px;
+}
+.car i{
+    color: dodgerblue;
+}
+.btn{
+    width: 300px;
+    height: 50px;
+    background-color: rgb(0, 26, 255);
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 20px 40px;
+}
+.btn:hover{
+    background-color: rgb(1, 20, 189);
+}
+.bunner{
+    width: 100%;
+    height: 70vh;
+    background: linear-gradient(90deg,blue,blueviolet,blue,blueviolet,pink,bisque,lightblue,blue,blueviolet,blue);
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.bunner img{
+    width: 700px;
+    height: 400px;
+    margin-left: 300px;
+    margin-top: 67px;
+}
+.lp{
+    font-size: 30px;
+    margin-left: 30px;
+}
+.lp button{
+    width: 250px;
+    height: 50px;
+    background-color: rgb(3, 24, 211);
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+.lp button:hover{
+    background-color: rgb(0, 15, 151);
+}
+.cardi img{
+    width: 400px;
+    height: 70%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.cardi p{
+    font-size: 20px;
+}
+.cardi{
+    width: 400px;
+    height: 350px;
+    text-align: left;
+}
+.cardi i{
+    color: dodgerblue;
+}
+.fa{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.nws{
+    width: 30%;
+    height: 200px;
+    transition: 0.5s;
+}
+.news{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(227, 241, 246);
+}
+.pa{
+    width: 90%;
+    height: 90vh;
+    margin: 0px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.news small{
+    font-weight: bold;
+}
+.nws i{
+    color: dodgerblue;
+}
+.nws:hover{
+    margin-top: -15px;
+}
+.mq{
+    margin-top: -55px;
+    margin-left: 100px;
+    font-weight: bold;
+}
+.mq i{
+    color: dodgerblue;
+}
+.foot{
+    width: 100%;
+    height: 50vh;
+}
+.foo{
+    width: 90%;
+    height: 49vh;
+    margin: 30px auto;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 20px;
+}
+.goo{
+    width: 16%;
+    height: 20vh;
+}
+.goo img{
+    width: 100px;
+}
+.jq b{
+     color: dodgerblue;
+    font-weight: bold;
+}
+.goo i{
+    font-size: 20px;
+}
+.goo button{
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    color: dodgerblue;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid dodgerblue;
+}
+.oo{
+    width: 80%;
+    height: 50px;
+    margin: 0px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.oo small{
+    color: dodgerblue;
+}
+.op{
+    color: dodgerblue;
+}
+.pagin{
+    margin: 40px 0px;
+    display: flex;
+    gap: 25px;
+    margin-left: 40px;
+}
+.pagin span{
+    width: 50px;
+    height: 50px;
+    border: 2px solid dodgerblue;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: dodgerblue;
+}
+.pagin span:hover{
+    border: 2px solid rgba(121, 186, 251, 0.572);
+    color: rgba(121, 186, 251, 0.572);
+}
